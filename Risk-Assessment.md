@@ -1,0 +1,46 @@
+# Risk assessment workflow
+
+[← Wiki home](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/wiki/Home)
+
+![Lifecycle](https://raw.githubusercontent.com/TomcoGame/Open-MABEL-Safety-Edition/main/docs/assets/wiki/safety-lifecycle-animated.svg)
+
+## Purpose
+Identify hazardous situations and derive risk-reduction measures for a defined robot configuration and operating context.
+
+## Inputs
+[Item definition](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/blob/main/safety/00_item_definition/item_definition.md), use cases, foreseeable misuse, operating modes, human interactions and subsystem constraints.
+
+## Procedure
+1. Define task, operating mode, robot configuration and exposure assumptions.
+2. Identify hazards and hazardous events for base, lift, arms, hands, power and control.
+3. Record causal scenarios and existing protective measures.
+4. Assess risk using the selected applicable methodology.
+5. Select risk-reduction measures and allocate candidate safety functions.
+6. Create or revise linked safety requirements.
+7. Review residual risk, unresolved assumptions and required validation.
+
+## Outputs
+[Hazard register](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/blob/main/safety/01_risk_assessment/hazard_register.csv) and linked [safety requirements](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/blob/main/safety/02_safety_requirements/safety_requirements.csv).
+
+## Review gate
+No risk-reduction claim is complete without a defined operating context, acceptance criterion, and verification route.
+
+## Interactive-style process visualization
+
+![Risk assessment workflow](https://raw.githubusercontent.com/TomcoGame/Open-MABEL-Safety-Edition/main/docs/assets/wiki/risk-assessment-animated.svg)
+
+[Static accessible version](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/blob/main/docs/assets/wiki/risk-assessment-static.svg)
+
+## Worked example — illustrative only
+
+**Scenario:** a vertical lift unexpectedly descends while a person is within the reachable workspace. **Hazard:** crushing or impact from gravity-loaded motion. **Potential controls:** mechanical load retention, monitored braking, controlled energy isolation, and access restrictions, subject to analysis. **Next step:** document risk assumptions and derive measurable requirements. This is a teaching example, not an assessed MABEL hazard.
+
+## Decision checklist
+
+- [ ] Is the configuration and operating mode explicit?
+- [ ] Are human exposure and foreseeable misuse considered?
+- [ ] Are initiating events and consequences distinguishable?
+- [ ] Are proposed controls linked to requirements?
+- [ ] Are residual risks and open assumptions recorded?
+
+[Downloadable risk review template](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/blob/main/docs/wiki/templates/risk-review-template.csv)
