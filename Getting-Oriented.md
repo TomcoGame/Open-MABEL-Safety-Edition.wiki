@@ -2,7 +2,7 @@
 
 [← Wiki home](https://github.com/TomcoGame/Open-MABEL-Safety-Edition/wiki/Home)
 
-![System breakdown](https://raw.githubusercontent.com/TomcoGame/Open-MABEL-Safety-Edition/main/docs/assets/branding/Open%2520MABEL%2520Safety%2520System%2520Breakdown-2.png)
+![System breakdown](https://raw.githubusercontent.com/TomcoGame/Open-MABEL-Safety-Edition/main/docs/assets/branding/Open%20MABEL%20Safety%20System%20Breakdown-2.png)
 
 ## Purpose
 Understand the Open MABEL baseline and the independent Safety Edition development scope.
